@@ -1,10 +1,12 @@
-# 🌍 World Database Analysis - SQL
+# 🌍 World Database Analysis Using MySQL Workbench
 
 [![SQL](https://img.shields.io/badge/SQL-Query%20Analysis-4479A1?logo=postgresql&logoColor=white)]()
 [![Database](https://img.shields.io/badge/Database-MySQL-00618A?logo=mysql&logoColor=white)]()
 [![Project Status](https://img.shields.io/badge/Status-Completed-success)]()
 
-The following table lists the advanced SQL queries used to analyze the **Country**, **City**, and **CountryLanguage** tables in the **World** database, covering **aggregate functions**, **calculated fields**, **sorting**, **filtering**, and **joining operations**.
+## 📝 Project Summary
+
+The following table lists the advanced SQL queries used to analyze the **Country**, **City**, and **CountryLanguage** tables in the **World** database, covering **aggregate functions**, **calculated fields**, **sorting**, **filtering**, and **joining operations**. This project was completed during a **Data Technician Bootcamp** and irrors the analytical tasks expected of a **Junior Data Analyst**.
 
 # 📘 Summary Table
 
